@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Manikanta%20Balla&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Multi-Agent%20Systems%20%7C%20Full-Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/manikanta0403">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=AI+Engineer+%40+NexusIQ+Solutions+%F0%9F%A4%96;Building+Multi-Agent+Systems+with+LangGraph+%F0%9F%95%B8%EF%B8%8F;RAG+Pipelines+%26+LLM+Applications+%F0%9F%93%9A;FastAPI+%C2%B7+Django+%C2%B7+Next.js+Developer+%E2%9A%A1;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=AI+Engineer+%40+NexusIQ+Solutions+%F0%9F%A4%96;Building+Multi-Agent+Systems+with+LangGraph+%F0%9F%95%B8%EF%B8%8F;RAG+Pipelines+%26+LLM+Applications+%F0%9F%93%9A;FastAPI+%C2%B7+Django+%C2%B7+Next.js+Developer+%E2%9A%A1;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
